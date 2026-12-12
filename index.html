@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆奶打卡 隐私政策</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&family=Noto+Sans+SC:wght@400;700&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffaf1,#101722);--ink:light-dark(#1d2433,#e9eef7);--soft:light-dark(#5c6577,#a8b3c6);--blue:#2f80ed;--deep:light-dark(#2f6fd6,#1c3f78);--card:light-dark(#ffffff,#172233);--line:light-dark(#efe5d3,#24324a);--milk:#fff4dc}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans SC","Noto Sans JP",system-ui,-apple-system,sans-serif;overflow-x:clip}
+article[lang=ja]{font-family:"Noto Sans JP",system-ui,sans-serif}
+article[lang=en]{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1040px;margin:0 auto}
+nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding-block:14px;background:var(--deep);color:#fff}
+nav b{font:800 18px/1.2 "M PLUS Rounded 1c",sans-serif}
+nav .langs{display:flex;gap:6px;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;padding:10px 14px;border-radius:999px;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+nav a[aria-current=true]{background:#fff;color:var(--deep);font-weight:700}
+nav a:focus-visible,a:focus-visible{outline:3px solid #ffd36b;outline-offset:2px}
+.hero{background:var(--blue);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero h1{font:800 clamp(32px,5vw,50px)/1.1 "M PLUS Rounded 1c",sans-serif;margin:0 0 14px}
+.hero p{margin:0;font-size:17px;max-width:34em;color:#eaf2ff}
+.hero svg{width:100%;height:auto;max-height:360px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin-top:22px}
+.facts div{background:rgba(255,255,255,.14);border-radius:16px;padding:12px 16px;font-weight:700;font-size:15px}
+main .wrap{max-width:760px}
+h2{font:800 clamp(21px,2.6vw,25px)/1.3 "M PLUS Rounded 1c",sans-serif;margin:34px 0 8px;color:var(--ink)}
+article[lang=en] h2{font-family:system-ui,-apple-system,sans-serif;font-weight:700}
+main p,main li{color:var(--ink)}
+main ul{padding-left:1.2em;margin:8px 0}
+.meta{color:var(--soft);font-size:15px;margin-top:0}
+.contact{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin-top:12px}
+.contact strong{font-size:17px;overflow-wrap:anywhere}
+a{color:var(--blue)}
+footer{color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
+[hidden]{display:none!important}
+@media(max-width:700px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero svg{max-height:220px;order:-1}}
+</style>
+</head>
+<body>
+<nav class="band">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;width:100%">
+    <b id="brand">豆奶打卡</b>
+    <div class="langs">
+      <a href="#zh" id="l-zh">简体中文</a>
+      <a href="#ja" id="l-ja">日本語</a>
+      <a href="#en" id="l-en">English</a>
+    </div>
+  </div>
+</nav>
+
+<!-- 共用插图：手机把数据留在里面 -->
+<template id="art">
+<svg viewBox="0 0 360 300" role="img">
+  <ellipse cx="180" cy="280" rx="120" ry="12" fill="#1b5fc4" opacity=".55"/>
+  <circle cx="290" cy="60" r="34" fill="#5c9cf5"/>
+  <circle cx="60" cy="210" r="46" fill="#4f93f2"/>
+  <rect x="110" y="20" width="140" height="258" rx="28" fill="#0f2f63"/>
+  <rect x="118" y="28" width="124" height="242" rx="21" fill="#fff4dc"/>
+  <rect x="156" y="36" width="48" height="12" rx="6" fill="#0f2f63"/>
+  <rect x="132" y="64" width="96" height="44" rx="12" fill="#2f80ed"/>
+  <text x="144" y="92" font-family="M PLUS Rounded 1c,sans-serif" font-weight="800" font-size="17" fill="#fff">12/12</text>
+  <circle cx="148" cy="134" r="14" fill="#f2994a"/><path d="M141 134l5 5 9-10" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="180" cy="134" r="14" fill="#bb6bd9"/><path d="M173 134l5 5 9-10" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="212" cy="134" r="14" fill="#27ae60"/><path d="M205 134l5 5 9-10" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="132" y="162" width="96" height="10" rx="5" fill="#f1dfbd"/>
+  <rect x="132" y="180" width="70" height="10" rx="5" fill="#f1dfbd"/>
+  <path d="M180 200c14 6 26 8 34 8v24c0 20-16 32-34 38-18-6-34-18-34-38v-24c8 0 20-2 34-8z" fill="#2f80ed"/>
+  <rect x="168" y="226" width="24" height="20" rx="4" fill="#fff"/>
+  <path d="M172 226v-6a8 8 0 0 1 16 0v6" stroke="#fff" stroke-width="4" fill="none"/>
+  <path d="M38 70h40M58 50v40" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+  <path d="M300 200l22 22M322 200l-22 22" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+  <path d="M262 150h40" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12" opacity=".6"/>
+</svg>
+</template>
+
+<!-- ===== 简体中文 ===== -->
+<article lang="zh-Hans" id="zh">
+<header class="band hero"><div class="wrap">
+  <div>
+    <h1>豆奶打卡不收集任何个人数据</h1>
+    <p>你的打卡、日程、待办和倒数日只保存在你自己的手机上。我们没有服务器，也看不到你的任何内容。</p>
+    <div class="facts"><div>无需注册账号</div><div>无广告、无统计分析</div><div>无跟踪、无第三方 SDK</div></div>
+  </div>
+  <div class="art" aria-label="手机把数据保存在本机的插图"></div>
+</div></header>
+<main class="band"><div class="wrap">
+  <h1 style="font:800 30px/1.2 'M PLUS Rounded 1c',sans-serif;margin:0">隐私政策</h1>
+  <p class="meta">适用于 iPhone App「豆奶打卡」（英文名 Dounai Habit，日文名 豆乳習慣）。生效日期：2026 年 12 月 12 日</p>
+
+  <h2>数据只保存在你的设备上</h2>
+  <p>你在 App 中输入的所有内容，包括打卡项目和打卡记录、日程、待办、倒数日，以及主题、语言等设置，都只保存在你的 iPhone 本机。这些数据不会发送给开发者，也不会发送给任何第三方。</p>
+  <p>如果你开启了 iPhone 的 iCloud 云备份，系统可能会把 App 数据包含在设备备份中。这由 Apple 管理，适用 Apple 的隐私政策。</p>
+
+  <h2>唯一的网络通信：节假日数据</h2>
+  <p>为了在日历中显示日本的法定节假日，App 会从日本内阁府网站下载公开的节假日列表（<a href="https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html">内阁府「国民の祝日」</a>）。这个请求不包含你的任何数据。和访问任何网站一样，对方服务器可能记录 IP 地址等访问信息。无法联网时，App 使用内置的节假日数据。</p>
+
+  <h2>备份文件由你自己保管</h2>
+  <p>使用「备份与恢复」导出时，App 会生成一个备份文件。文件保存或发送到哪里（如「文件」App、iCloud 云盘、隔空投送）完全由你决定。用「替换」方式导入前，App 会自动把现有数据备份到本机「文件」App 中的「豆奶打卡 › 自动备份」文件夹，最多保留最近 5 份。</p>
+
+  <h2>我们不做的事</h2>
+  <ul>
+    <li>不要求注册或登录，不收集姓名、邮箱、电话等信息</li>
+    <li>不显示广告，不使用统计分析或崩溃收集服务</li>
+    <li>不跟踪你在其他 App 或网站上的活动</li>
+    <li>不使用任何第三方 SDK</li>
+    <li>不访问通讯录、照片、定位、相机或麦克风</li>
+  </ul>
+
+  <h2>儿童</h2>
+  <p>本 App 不收集任何人的个人信息，包括儿童。</p>
+
+  <h2>删除数据</h2>
+  <p>在 App 中可以随时删除单条内容。删除 App 后，保存在本机的全部数据也会一起删除（之前导出的备份文件除外）。</p>
+
+  <h2>政策变更</h2>
+  <p>如果本政策有变更，会更新本页面并修改上方的生效日期。</p>
+
+  <h2>联系与支持</h2>
+  <div class="contact">
+    <p style="margin:0">使用中遇到问题、发现 bug，或对隐私有任何疑问，请发邮件联系开发者：</p>
+    <p style="margin:6px 0 0"><strong class="mail"><a href="mailto:1152735410@qq.com">1152735410@qq.com</a></strong></p>
+  </div>
+</div></main>
+</article>
+
+<!-- ===== 日本語 ===== -->
+<article lang="ja" id="ja" hidden>
+<header class="band hero"><div class="wrap">
+  <div>
+    <h1>豆乳習慣は個人データを一切収集しません</h1>
+    <p>習慣の記録、予定、ToDo、カウントダウンは、あなたの iPhone の中だけに保存されます。開発者はサーバーを持たず、内容を見ることもできません。</p>
+    <div class="facts"><div>アカウント登録不要</div><div>広告・アクセス解析なし</div><div>トラッキング・外部 SDK なし</div></div>
+  </div>
+  <div class="art" aria-label="データを端末の中に保つスマートフォンのイラスト"></div>
+</div></header>
+<main class="band"><div class="wrap">
+  <h1 style="font:800 30px/1.2 'M PLUS Rounded 1c',sans-serif;margin:0">プライバシーポリシー</h1>
+  <p class="meta">iPhone アプリ「豆乳習慣」（中国語名 豆奶打卡、英語名 Dounai Habit）に適用されます。施行日：2026 年 12 月 12 日</p>
+
+  <h2>データは端末の中だけに保存されます</h2>
+  <p>アプリに入力した内容（習慣と記録、予定、ToDo、カウントダウン、テーマや言語などの設定）は、すべてお使いの iPhone の中だけに保存されます。開発者や第三者に送信されることはありません。</p>
+  <p>iPhone の iCloud バックアップを有効にしている場合、アプリのデータが端末のバックアップに含まれることがあります。これは Apple が管理しており、Apple のプライバシーポリシーが適用されます。</p>
+
+  <h2>唯一の通信：祝日データ</h2>
+  <p>カレンダーに日本の祝日を表示するため、内閣府のウェブサイトから公開されている祝日一覧をダウンロードします（<a href="https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html">内閣府「国民の祝日について」</a>）。この通信にあなたのデータは含まれません。一般的なウェブサイトの閲覧と同様に、相手のサーバーに IP アドレスなどのアクセス情報が記録される場合があります。オフラインのときは、アプリに内蔵された祝日データを使います。</p>
+
+  <h2>バックアップファイルはご自身で管理</h2>
+  <p>「バックアップと復元」で書き出したファイルの保存先や送信先（「ファイル」App、iCloud Drive、AirDrop など）は、すべてご自身で決められます。「置き換え」で読み込む前には、今のデータを端末内の「ファイル」App ›「豆乳習慣」›「自動バックアップ」フォルダに自動で保存します（最新 5 件まで）。</p>
+
+  <h2>行わないこと</h2>
+  <ul>
+    <li>登録やログインは不要で、氏名・メールアドレス・電話番号などを収集しません</li>
+    <li>広告を表示せず、アクセス解析やクラッシュ収集サービスも使いません</li>
+    <li>他のアプリやウェブサイトでの行動を追跡しません</li>
+    <li>外部の SDK を使用しません</li>
+    <li>連絡先、写真、位置情報、カメラ、マイクにアクセスしません</li>
+  </ul>
+
+  <h2>お子さまについて</h2>
+  <p>本アプリは、お子さまを含め、どなたの個人情報も収集しません。</p>
+
+  <h2>データの削除</h2>
+  <p>アプリ内でいつでも個々の項目を削除できます。アプリを削除すると、端末内のデータもすべて削除されます（書き出したバックアップファイルを除く）。</p>
+
+  <h2>ポリシーの変更</h2>
+  <p>本ポリシーを変更する場合は、このページを更新し、上記の施行日を改めます。</p>
+
+  <h2>お問い合わせ・サポート</h2>
+  <div class="contact">
+    <p style="margin:0">不具合のご報告、ご質問、プライバシーに関するお問い合わせは、メールでご連絡ください：</p>
+    <p style="margin:6px 0 0"><strong class="mail"><a href="mailto:1152735410@qq.com">1152735410@qq.com</a></strong></p>
+  </div>
+</div></main>
+</article>
+
+<!-- ===== English ===== -->
+<article lang="en" id="en" hidden>
+<header class="band hero"><div class="wrap">
+  <div>
+    <h1>Dounai Habit collects no personal data</h1>
+    <p>Your habits, check-ins, calendar, to-dos and countdowns are stored only on your own iPhone. There is no server, and the developer can't see any of your content.</p>
+    <div class="facts"><div>No account needed</div><div>No ads, no analytics</div><div>No tracking, no third-party SDKs</div></div>
+  </div>
+  <div class="art" aria-label="Drawing of a phone keeping its data inside"></div>
+</div></header>
+<main class="band"><div class="wrap">
+  <h1 style="font:700 30px/1.2 system-ui,-apple-system,sans-serif;margin:0">Privacy Policy</h1>
+  <p class="meta">Applies to the iPhone app “Dounai Habit” (豆奶打卡 in Chinese, 豆乳習慣 in Japanese). Effective date: December 12, 2026</p>
+
+  <h2>Your data stays on your device</h2>
+  <p>Everything you enter in the app — habits and check-ins, calendar events, to-dos, countdowns, and settings such as theme and language — is stored only on your iPhone. None of it is sent to the developer or to any third party.</p>
+  <p>If iCloud Backup is turned on for your iPhone, the system may include the app's data in your device backup. That backup is managed by Apple under Apple's privacy policy.</p>
+
+  <h2>The only network request: public holidays</h2>
+  <p>To show Japanese public holidays in the calendar, the app downloads the public holiday list published by the Cabinet Office of Japan (<a href="https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html">Cabinet Office: National Holidays</a>). The request contains none of your data. As with visiting any website, that server may log access information such as your IP address. When you're offline, the app uses a built-in copy of the holiday list.</p>
+
+  <h2>You keep your backup files</h2>
+  <p>When you use Backup &amp; Restore, the app creates a backup file, and you decide where it goes (the Files app, iCloud Drive, AirDrop and so on). Before importing with “Replace”, the app saves your current data to Files › On My iPhone › Dounai Habit › Auto Backups on your device, keeping the 5 most recent.</p>
+
+  <h2>What we don't do</h2>
+  <ul>
+    <li>No sign-up or login; we don't collect your name, email or phone number</li>
+    <li>No ads, analytics or crash-reporting services</li>
+    <li>No tracking of your activity in other apps or websites</li>
+    <li>No third-party SDKs</li>
+    <li>No access to contacts, photos, location, camera or microphone</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>The app collects no personal information from anyone, including children.</p>
+
+  <h2>Deleting your data</h2>
+  <p>You can delete any item in the app at any time. Deleting the app deletes all of its data on your device (backup files you exported are not affected).</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, this page will be updated along with the effective date above.</p>
+
+  <h2>Contact &amp; support</h2>
+  <div class="contact">
+    <p style="margin:0">For bug reports, questions or privacy concerns, please email the developer:</p>
+    <p style="margin:6px 0 0"><strong class="mail"><a href="mailto:1152735410@qq.com">1152735410@qq.com</a></strong></p>
+  </div>
+</div></main>
+</article>
+
+<footer class="band"><div class="wrap">© 2026 Dounai Habit</div></footer>
+
+<script>
+{
+  const art = document.getElementById('art').innerHTML;
+  for (const el of document.querySelectorAll('.art')) el.innerHTML = art;
+  const names = { zh: '豆奶打卡', ja: '豆乳習慣', en: 'Dounai Habit' };
+  const titles = { zh: '豆奶打卡 隐私政策', ja: '豆乳習慣 プライバシーポリシー', en: 'Dounai Habit Privacy Policy' };
+  const guess = () => {
+    const l = (navigator.language || '').toLowerCase();
+    return l.startsWith('ja') ? 'ja' : l.startsWith('zh') ? 'zh' : 'en';
+  };
+  const show = () => {
+    const h = location.hash.slice(1);
+    const cur = names[h] ? h : guess();
+    for (const k of Object.keys(names)) {
+      document.getElementById(k).hidden = k !== cur;
+      document.getElementById('l-' + k).setAttribute('aria-current', k === cur ? 'true' : 'false');
+    }
+    document.getElementById('brand').textContent = names[cur];
+    document.documentElement.lang = cur === 'zh' ? 'zh-Hans' : cur;
+    document.title = titles[cur];
+  };
+  window.addEventListener('hashchange', show);
+  show();
+}
+</script>
+</body>
+</html>
